@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:08:17.471716+00:00",
+  "generated_at": "2026-12-30T13:24:04.794801+00:00",
   "top_n": 30,
   "groups": [
     "Beauty & personal",
@@ -16,7 +16,7 @@
       "group": "Cards & stationery",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/officeproduct",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fofficeproduct&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:44.070945+00:00",
+      "failed_at": "2026-12-30T13:23:33.582268+00:00",
       "products": [
         {
           "asin": "B0GFXNPZ7Y",
@@ -565,7 +565,7 @@
       "group": "Cards & stationery",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/officeproduct/332146031",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fofficeproduct%2F332146031&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:44.081631+00:00",
+      "failed_at": "2026-12-30T13:23:33.584891+00:00",
       "products": [
         {
           "asin": "B01MXPZ90N",
@@ -1114,7 +1114,7 @@
       "group": "Cards & stationery",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/officeproduct/332149031",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fofficeproduct%2F332149031&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:44.088818+00:00",
+      "failed_at": "2026-12-30T13:23:33.587757+00:00",
       "products": [
         {
           "asin": "B0HKYKSBP7",
@@ -1663,7 +1663,7 @@
       "group": "Cards & stationery",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/officeproduct/217147031",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fofficeproduct%2F217147031&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:44.230590+00:00",
+      "failed_at": "2026-12-30T13:23:34.527371+00:00",
       "products": [
         {
           "asin": "B0HKYKSBP7",
@@ -2206,13 +2206,21 @@
       "scraped_at": "2026-12-05T23:36:40.273730+00:00",
       "stale": true
     },
+    "stationery": {
+      "ok": false,
+      "label": "Stationery",
+      "group": "Cards & stationery",
+      "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/officeproduct/129837031",
+      "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fofficeproduct%2F129837031&country_code=gb&render=true",
+      "failed_at": "2026-12-30T13:23:38.770192+00:00"
+    },
     "furniture": {
       "ok": false,
       "label": "Furniture",
       "group": "Home & living",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/kitchen/11711651",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fkitchen%2F11711651&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:49.629880+00:00"
+      "failed_at": "2026-12-30T13:23:38.776107+00:00"
     },
     "home-kitchen": {
       "ok": false,
@@ -2220,7 +2228,7 @@
       "group": "Home & living",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/kitchen",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fkitchen&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:49.647898+00:00",
+      "failed_at": "2026-12-30T13:23:38.821363+00:00",
       "products": [
         {
           "asin": "B0CL9Q5F7R",
@@ -2763,21 +2771,13 @@
       "scraped_at": "2026-12-05T23:36:44.741703+00:00",
       "stale": true
     },
-    "stationery": {
-      "ok": false,
-      "label": "Stationery",
-      "group": "Cards & stationery",
-      "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/officeproduct/129837031",
-      "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fofficeproduct%2F129837031&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:49.710267+00:00"
-    },
     "garden": {
       "ok": false,
       "label": "Garden & outdoors",
       "group": "Home & living",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/garden",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fgarden&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:49.869445+00:00"
+      "failed_at": "2026-12-30T13:23:39.724840+00:00"
     },
     "diy": {
       "ok": false,
@@ -2785,7 +2785,7 @@
       "group": "Home & living",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/diy",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fdiy&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:55.173543+00:00",
+      "failed_at": "2026-12-30T13:23:43.932704+00:00",
       "products": [
         {
           "asin": "B07T8TR863",
@@ -3334,7 +3334,7 @@
       "group": "Home & living",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/lighting",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Flighting&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:55.182153+00:00",
+      "failed_at": "2026-12-30T13:23:43.965573+00:00",
       "products": [
         {
           "asin": "B09FSG3PQS",
@@ -3883,7 +3883,7 @@
       "group": "Gifts & celebration",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/kids",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fkids&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:55.194737+00:00",
+      "failed_at": "2026-12-30T13:23:44.183549+00:00",
       "products": [
         {
           "asin": "B0DHSBBV6R",
@@ -4432,7 +4432,15 @@
       "group": "Gifts & celebration",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/kitchen/3149053031",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fkitchen%2F3149053031&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:07:55.407714+00:00"
+      "failed_at": "2026-12-30T13:23:45.027794+00:00"
+    },
+    "jewellery": {
+      "ok": false,
+      "label": "Jewellery",
+      "group": "Gifts & celebration",
+      "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/jewelry",
+      "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fjewelry&country_code=gb&render=true",
+      "failed_at": "2026-12-30T13:23:49.152875+00:00"
     },
     "handmade": {
       "ok": false,
@@ -4440,7 +4448,7 @@
       "group": "Gifts & celebration",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/handmade",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fhandmade&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:00.698716+00:00",
+      "failed_at": "2026-12-30T13:23:49.214106+00:00",
       "products": [
         {
           "asin": "B0GKPV6NYM",
@@ -4989,7 +4997,7 @@
       "group": "Beauty & personal",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/beauty",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fbeauty&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:00.840533+00:00",
+      "failed_at": "2026-12-30T13:23:49.375884+00:00",
       "products": [
         {
           "asin": "B0DGTMR754",
@@ -5538,7 +5546,7 @@
       "group": "Beauty & personal",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/drugstore",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fdrugstore&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:01.068275+00:00",
+      "failed_at": "2026-12-30T13:23:51.124922+00:00",
       "products": [
         {
           "asin": "B0C9VVCL12",
@@ -6081,21 +6089,13 @@
       "scraped_at": "2026-12-05T14:55:30.820105+00:00",
       "stale": true
     },
-    "jewellery": {
-      "ok": false,
-      "label": "Jewellery",
-      "group": "Gifts & celebration",
-      "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/jewelry",
-      "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fjewelry&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:01.495625+00:00"
-    },
     "fashion": {
       "ok": false,
       "label": "Fashion",
       "group": "Beauty & personal",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/fashion",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Ffashion&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:06.454698+00:00",
+      "failed_at": "2026-12-30T13:23:54.367618+00:00",
       "products": [
         {
           "asin": "B001BEAWXY",
@@ -6644,7 +6644,7 @@
       "group": "Media & tech",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/books",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fbooks&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:06.554492+00:00",
+      "failed_at": "2026-12-30T13:23:54.480619+00:00",
       "products": [
         {
           "asin": "1405985453",
@@ -7199,7 +7199,7 @@
       "group": "Media & tech",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/electronics",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Felectronics&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:06.737601+00:00",
+      "failed_at": "2026-12-30T13:23:54.604655+00:00",
       "products": [
         {
           "asin": "B093C9B1HK",
@@ -7748,7 +7748,7 @@
       "group": "Media & tech",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/computers",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fcomputers&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:07.015565+00:00",
+      "failed_at": "2026-12-30T13:23:57.212465+00:00",
       "products": [
         {
           "asin": "B08T1HR5CS",
@@ -8297,7 +8297,7 @@
       "group": "Media & tech",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/videogames",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fvideogames&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:11.960626+00:00",
+      "failed_at": "2026-12-30T13:23:59.597398+00:00",
       "products": [
         {
           "asin": "B0H25M1QJS",
@@ -8840,562 +8840,13 @@
       "scraped_at": "2026-12-05T14:55:37.239900+00:00",
       "stale": true
     },
-    "pets": {
-      "ok": false,
-      "label": "Pet supplies",
-      "group": "Everyday",
-      "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/pet-supplies",
-      "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fpet-supplies&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:12.232305+00:00",
-      "products": [
-        {
-          "asin": "B001MZV3OO",
-          "rank": 1,
-          "title": "Catsan Hygiene Plus Cat Litter White, 20L",
-          "brand": "Catsan Hygiene",
-          "price": "£11.99",
-          "price_value": 11.99,
-          "rating": 4.6,
-          "reviews": 33969,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71bURZaHfFL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B001MZV3OO",
-          "prev_rank": 2,
-          "delta": 1,
-          "is_new": false
-        },
-        {
-          "asin": "B0DPJBZPRW",
-          "rank": 2,
-          "title": "FELIX Doubly Delicious Countryside Selection in Jelly Wet Cat Food 40x85g",
-          "brand": "FELIX Doubly",
-          "price": "£12.95",
-          "price_value": 12.95,
-          "rating": 4.7,
-          "reviews": 2588,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/61Gqs8lC5kL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0DPJBZPRW",
-          "prev_rank": 1,
-          "delta": -1,
-          "is_new": false
-        },
-        {
-          "asin": "B097YYPXWN",
-          "rank": 3,
-          "title": "WINALOT Sunday Dinner Mixed in Gravy Wet Dog Food Pouches 40x100g",
-          "brand": "WINALOT Sunday",
-          "price": "£10.99",
-          "price_value": 10.99,
-          "rating": 4.7,
-          "reviews": 4817,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/81cTLAkQVeL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B097YYPXWN",
-          "prev_rank": 3,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B00MW8G3YU",
-          "rank": 4,
-          "title": "Amazon Basics Puppy Training Pads, 5-Layer Leakproof Design, Quick-Dry Surface, Regular 56 x 56 cm, Pack of 50, Blue",
-          "brand": "",
-          "price": "£7.49",
-          "price_value": 7.49,
-          "rating": 4.4,
-          "reviews": 223701,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/61vnLxdQpoL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B00MW8G3YU",
-          "prev_rank": 4,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B0BQNBM2N8",
-          "rank": 5,
-          "title": "WHISKAS Adult Wet Cat Food in Jelly 40x85g Fish Favourites | Adult cat food with 100% high quality ingredients, Cat food in jelly with 90% animal-source protein & immune support",
-          "brand": "WHISKAS Adult",
-          "price": "£11.85",
-          "price_value": 11.85,
-          "rating": 4.7,
-          "reviews": 3402,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71043sX-2fL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0BQNBM2N8",
-          "prev_rank": 5,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B08BL8QX55",
-          "rank": 6,
-          "title": "GOURMET Perle Wet Cat Food Ocean Collection Gravy Mix 40x85g Pouches",
-          "brand": "GOURMET Perle",
-          "price": "£15.50",
-          "price_value": 15.5,
-          "rating": 4.6,
-          "reviews": 2377,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/711HGl9JSIL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B08BL8QX55",
-          "prev_rank": 7,
-          "delta": 1,
-          "is_new": false
-        },
-        {
-          "asin": "B06Y3WGZTZ",
-          "rank": 7,
-          "title": "Pet Munchies Venison & Beef Liver Dog Training Treats, Grain Free Tasty Bites with Natural Real Meat, Low in Fat 50g",
-          "brand": "Pet Munchies",
-          "price": "£1.80",
-          "price_value": 1.8,
-          "rating": 4.7,
-          "reviews": 3446,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/710wA-gNETL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B06Y3WGZTZ",
-          "prev_rank": 6,
-          "delta": -1,
-          "is_new": false
-        },
-        {
-          "asin": "B00BSYR7K8",
-          "rank": 8,
-          "title": "Earth Rated Dog Poo Bags, Guaranteed Leak Proof and Extra Thick Waste Bag Refill Rolls For Dogs, Lavender Scented, 270 Count",
-          "brand": "Earth Rated",
-          "price": "£10.49",
-          "price_value": 10.49,
-          "rating": 4.7,
-          "reviews": 231093,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71BiFAl4zsL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B00BSYR7K8",
-          "prev_rank": 8,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B0BQ3Q43CD",
-          "rank": 9,
-          "title": "WHISKAS Adult Wet Cat Food in Jelly 40x85g Poultry Feasts | Adult cat food with 100% high quality ingredients, Cat food in jelly with 90% animal-source protein & immune support",
-          "brand": "WHISKAS Adult",
-          "price": "£11.85",
-          "price_value": 11.85,
-          "rating": 4.7,
-          "reviews": 6652,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71W-gA2xCEL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0BQ3Q43CD",
-          "prev_rank": 11,
-          "delta": 2,
-          "is_new": false
-        },
-        {
-          "asin": "B074F2M8V3",
-          "rank": 10,
-          "title": "SHEBA Fine Flakes Adult Wet Cat Food Pouches 40x85g Fish (Pack of 40) | Wet cat food pouches with whitefish, salmon, cod & tuna, Cat food in jelly with no artificial colours or preservatives",
-          "brand": "SHEBA Fine",
-          "price": "£17.68",
-          "price_value": 17.68,
-          "rating": 4.7,
-          "reviews": 6357,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/61tgN8Rkg-L._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B074F2M8V3",
-          "prev_rank": 10,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B0DYDVGJBP",
-          "rank": 11,
-          "title": "PURINA ONE Bifensis Adult Dry Cat Food Chicken 7.5kg Pack",
-          "brand": "PURINA ONE",
-          "price": "£23.99",
-          "price_value": 23.99,
-          "rating": 4.8,
-          "reviews": 13059,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71shbGwKR+L._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0DYDVGJBP",
-          "prev_rank": 9,
-          "delta": -2,
-          "is_new": false
-        },
-        {
-          "asin": "B09XDHHJ4G",
-          "rank": 12,
-          "title": "Wagg Active Goodness Complete Dry Adult Dog Food Beef 12kg | Meaty Ingredients Come 1st - 100% Balanced with Natural Ingredients - Supports Digestive Health",
-          "brand": "Wagg Active",
-          "price": "£8.99",
-          "price_value": 8.99,
-          "rating": 4.7,
-          "reviews": 2683,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/618k+gNOo4L._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B09XDHHJ4G",
-          "prev_rank": 12,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B0CY5LF8DW",
-          "rank": 13,
-          "title": "FELIX Original Mixed Selection in Jelly Wet Cat Food 40x85g",
-          "brand": "FELIX",
-          "price": "£9.99",
-          "price_value": 9.99,
-          "rating": 4.7,
-          "reviews": 3908,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/812KanVYFxL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0CY5LF8DW",
-          "prev_rank": 13,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B014PCXKNW",
-          "rank": 14,
-          "title": "Catsan Hygiene Non-Clumping Cat Litter",
-          "brand": "Catsan Hygiene",
-          "price": "£7.49",
-          "price_value": 7.49,
-          "rating": 4.7,
-          "reviews": 4319,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71ZEJF7qhdL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B014PCXKNW",
-          "prev_rank": 16,
-          "delta": 2,
-          "is_new": false
-        },
-        {
-          "asin": "B0047VWPNI",
-          "rank": 15,
-          "title": "ProDen PlaqueOff 60g Powder for Dogs - VOHC Accepted, 6-Month Supply | VOHC Accepted, Clinically Proven, Organic Seaweed for Dogs, Removes Bad Breath,Tartar Build-up, Formation, 100% Natural,",
-          "brand": "ProDen PlaqueOff",
-          "price": "£13.60",
-          "price_value": 13.6,
-          "rating": 4.2,
-          "reviews": 34355,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71O7xRjCdkL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0047VWPNI",
-          "prev_rank": 14,
-          "delta": -1,
-          "is_new": false
-        },
-        {
-          "asin": "B07JD6VHXG",
-          "rank": 16,
-          "title": "Lily's Kitchen Natural Adult Dog Food Wet, 150g",
-          "brand": "Lily's Kitchen",
-          "price": "£7.49",
-          "price_value": 7.49,
-          "rating": 4.6,
-          "reviews": 7063,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71aJnxICHHL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B07JD6VHXG",
-          "prev_rank": 15,
-          "delta": -1,
-          "is_new": false
-        },
-        {
-          "asin": "B08LPMK715",
-          "rank": 17,
-          "title": "FELIX Tasty Shreds Adult Wet Cat Food, 40 x 80g",
-          "brand": "FELIX Tasty",
-          "price": "£12.07",
-          "price_value": 12.07,
-          "rating": 4.6,
-          "reviews": 3614,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/714Tvips6+L._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B08LPMK715",
-          "prev_rank": 17,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B07GFYV86Z",
-          "rank": 18,
-          "title": "by Amazon - Complete Dry Cat Food with Chicken, Turkey and Vegetables, 1 pack of 3kg",
-          "brand": "by Amazon",
-          "price": "£5.45",
-          "price_value": 5.45,
-          "rating": 4.5,
-          "reviews": 8146,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71sbqZfXXqL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B07GFYV86Z",
-          "prev_rank": 18,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B08X5Q9B8J",
-          "rank": 19,
-          "title": "Harringtons Complete Wet Adult Dog Food Trays Meaty Pack 16x400g | 90% Meat & Veg - Made with Natural Ingredients - Freshly Prepared Meat Ingredients - Maintains Skin & Coat",
-          "brand": "Harringtons Complete",
-          "price": "£13.15",
-          "price_value": 13.15,
-          "rating": 4.6,
-          "reviews": 2837,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/81J+EGSMIQL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B08X5Q9B8J",
-          "prev_rank": 21,
-          "delta": 2,
-          "is_new": false
-        },
-        {
-          "asin": "B01CZNPFCC",
-          "rank": 20,
-          "title": "Simple Solution Extreme Pet Stain and Odour Remover Triple Strength 500ml",
-          "brand": "Simple Solution",
-          "price": "£7.99",
-          "price_value": 7.99,
-          "rating": 4.3,
-          "reviews": 48169,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71u-VxupjNL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B01CZNPFCC",
-          "prev_rank": 19,
-          "delta": -1,
-          "is_new": false
-        },
-        {
-          "asin": "B006V3OB64",
-          "rank": 21,
-          "title": "Earth Rated Dog Poo Bags with Handles, Easy Tie and Guaranteed Leakproof, Lavender Scented, 120 Bags",
-          "brand": "Earth Rated",
-          "price": "£5.99",
-          "price_value": 5.99,
-          "rating": 4.7,
-          "reviews": 31310,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71tisp8d-WL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B006V3OB64",
-          "prev_rank": 22,
-          "delta": 1,
-          "is_new": false
-        },
-        {
-          "asin": "B0BCK4K9ZC",
-          "rank": 22,
-          "title": "FRONTLINE WORMER - Worming Tablets for Dogs - 2 Tablets",
-          "brand": "FRONTLINE WORMER",
-          "price": "£5.69",
-          "price_value": 5.69,
-          "rating": 4.6,
-          "reviews": 9385,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71J9thqy62L._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0BCK4K9ZC",
-          "prev_rank": 20,
-          "delta": -2,
-          "is_new": false
-        },
-        {
-          "asin": "B0DG933ZKR",
-          "rank": 23,
-          "title": "by Amazon Clumping Fine Unscented Cat Litter 10L (Pack of 1)",
-          "brand": "",
-          "price": "£7.09",
-          "price_value": 7.09,
-          "rating": 4.2,
-          "reviews": 2258,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71TBwoB+K3L._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0DG933ZKR",
-          "prev_rank": 27,
-          "delta": 4,
-          "is_new": false
-        },
-        {
-          "asin": "B00V7XP662",
-          "rank": 24,
-          "title": "Ever Clean Clumping Cat Litter, Multicat, Scented, 10L | Scented for long-lasting freshness, Unbeatable Clumping Strength",
-          "brand": "Ever Clean",
-          "price": "£16.89",
-          "price_value": 16.89,
-          "rating": 4.4,
-          "reviews": 4442,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/61APvxs6oXL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B00V7XP662",
-          "prev_rank": 24,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B0F3DQLMM7",
-          "rank": 25,
-          "title": "Webbox Lick-e-Lix Cat Treats Variety Value Pack - Kitten Friendly, Grain Free, No Artificial Preservatives or Colours (50 Pack), Packaging May Vary",
-          "brand": "Webbox Lick-e-Lix",
-          "price": "£16.50",
-          "price_value": 16.5,
-          "rating": 4.8,
-          "reviews": 1975,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71K9La30xYL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0F3DQLMM7",
-          "prev_rank": 23,
-          "delta": -2,
-          "is_new": false
-        },
-        {
-          "asin": "B0DVGJXG16",
-          "rank": 26,
-          "title": "Scrumbles • Cat Treats • Krunchies • Dental • All Lifestages • 60g Bag • Active CHMP Ingredient • Hypoallergenic • No Added Sugar • Gluten Free • Low Calories",
-          "brand": "Scrumbles",
-          "price": "£1.00",
-          "price_value": 1.0,
-          "rating": 4.8,
-          "reviews": 718,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71CIbAdZNNL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B0DVGJXG16",
-          "prev_rank": 26,
-          "delta": 0,
-          "is_new": false
-        },
-        {
-          "asin": "B07NHGX19F",
-          "rank": 27,
-          "title": "Earth Rated Dog Wipes, Hypoallergenic, Cleaning and Hydrating, for Grooming Paws, Body and Bums, Lavender Scented, 100 Count",
-          "brand": "Earth Rated",
-          "price": "£5.36",
-          "price_value": 5.36,
-          "rating": 4.7,
-          "reviews": 24025,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/61dvtsC8ACL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B07NHGX19F",
-          "prev_rank": 25,
-          "delta": -2,
-          "is_new": false
-        },
-        {
-          "asin": "B08CJ6J3BP",
-          "rank": 28,
-          "title": "Dr. Beckmann Pet Stain & Odour Remover, 650ml | Eliminates stains and odours caused by pets. Targets urine. Ideal for carpets, rugs, doormats.",
-          "brand": "Dr Beckmann",
-          "price": "£3.50",
-          "price_value": 3.5,
-          "rating": 4.6,
-          "reviews": 16198,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71X3RLu4xDL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B08CJ6J3BP",
-          "prev_rank": 30,
-          "delta": 2,
-          "is_new": false
-        },
-        {
-          "asin": "B07QZYP7QH",
-          "rank": 29,
-          "title": "PURINA ONE Mini Fillets Mixed Selection in Gravy Adult Wet Cat Food 40x85g",
-          "brand": "PURINA ONE",
-          "price": "£14.75",
-          "price_value": 14.75,
-          "rating": 4.6,
-          "reviews": 6986,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71Rt-P1OiaL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B07QZYP7QH",
-          "prev_rank": 28,
-          "delta": -1,
-          "is_new": false
-        },
-        {
-          "asin": "B00KVGRZ6A",
-          "rank": 30,
-          "title": "IAMS Adult Complete Dry Cat Food Chicken 3kg - Supports Strong Immune System",
-          "brand": "IAMS Adult",
-          "price": "£14.48",
-          "price_value": 14.48,
-          "rating": 4.7,
-          "reviews": 9359,
-          "badges": [],
-          "image": "https://images-eu.ssl-images-amazon.com/images/I/71g9g3sg5nL._AC_UL300_SR300,200_.jpg",
-          "url": "https://www.amazon.co.uk/dp/B00KVGRZ6A",
-          "prev_rank": 29,
-          "delta": -1,
-          "is_new": false
-        }
-      ],
-      "brands": [
-        {
-          "brand": "Earth Rated",
-          "count": 3
-        },
-        {
-          "brand": "Catsan Hygiene",
-          "count": 2
-        },
-        {
-          "brand": "WHISKAS Adult",
-          "count": 2
-        },
-        {
-          "brand": "PURINA ONE",
-          "count": 2
-        },
-        {
-          "brand": "FELIX Doubly",
-          "count": 1
-        },
-        {
-          "brand": "WINALOT Sunday",
-          "count": 1
-        },
-        {
-          "brand": "GOURMET Perle",
-          "count": 1
-        },
-        {
-          "brand": "Pet Munchies",
-          "count": 1
-        },
-        {
-          "brand": "SHEBA Fine",
-          "count": 1
-        },
-        {
-          "brand": "Wagg Active",
-          "count": 1
-        },
-        {
-          "brand": "FELIX",
-          "count": 1
-        },
-        {
-          "brand": "ProDen PlaqueOff",
-          "count": 1
-        }
-      ],
-      "stats": {
-        "avg_rating": 4.61,
-        "total_reviews": 753211,
-        "median_price": 10.99,
-        "with_price": 30
-      },
-      "count": 30,
-      "scraped_at": "2026-12-05T14:55:39.249699+00:00",
-      "stale": true
-    },
     "grocery": {
       "ok": false,
       "label": "Grocery",
       "group": "Everyday",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/grocery",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fgrocery&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:12.409221+00:00",
+      "failed_at": "2026-12-30T13:23:59.667753+00:00",
       "products": [
         {
           "asin": "B007C7KGKI",
@@ -9938,13 +9389,562 @@
       "scraped_at": "2026-12-05T14:55:38.582711+00:00",
       "stale": true
     },
+    "pets": {
+      "ok": false,
+      "label": "Pet supplies",
+      "group": "Everyday",
+      "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/pet-supplies",
+      "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fpet-supplies&country_code=gb&render=true",
+      "failed_at": "2026-12-30T13:24:00.370443+00:00",
+      "products": [
+        {
+          "asin": "B001MZV3OO",
+          "rank": 1,
+          "title": "Catsan Hygiene Plus Cat Litter White, 20L",
+          "brand": "Catsan Hygiene",
+          "price": "£11.99",
+          "price_value": 11.99,
+          "rating": 4.6,
+          "reviews": 33969,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71bURZaHfFL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B001MZV3OO",
+          "prev_rank": 2,
+          "delta": 1,
+          "is_new": false
+        },
+        {
+          "asin": "B0DPJBZPRW",
+          "rank": 2,
+          "title": "FELIX Doubly Delicious Countryside Selection in Jelly Wet Cat Food 40x85g",
+          "brand": "FELIX Doubly",
+          "price": "£12.95",
+          "price_value": 12.95,
+          "rating": 4.7,
+          "reviews": 2588,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/61Gqs8lC5kL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0DPJBZPRW",
+          "prev_rank": 1,
+          "delta": -1,
+          "is_new": false
+        },
+        {
+          "asin": "B097YYPXWN",
+          "rank": 3,
+          "title": "WINALOT Sunday Dinner Mixed in Gravy Wet Dog Food Pouches 40x100g",
+          "brand": "WINALOT Sunday",
+          "price": "£10.99",
+          "price_value": 10.99,
+          "rating": 4.7,
+          "reviews": 4817,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/81cTLAkQVeL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B097YYPXWN",
+          "prev_rank": 3,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B00MW8G3YU",
+          "rank": 4,
+          "title": "Amazon Basics Puppy Training Pads, 5-Layer Leakproof Design, Quick-Dry Surface, Regular 56 x 56 cm, Pack of 50, Blue",
+          "brand": "",
+          "price": "£7.49",
+          "price_value": 7.49,
+          "rating": 4.4,
+          "reviews": 223701,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/61vnLxdQpoL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B00MW8G3YU",
+          "prev_rank": 4,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B0BQNBM2N8",
+          "rank": 5,
+          "title": "WHISKAS Adult Wet Cat Food in Jelly 40x85g Fish Favourites | Adult cat food with 100% high quality ingredients, Cat food in jelly with 90% animal-source protein & immune support",
+          "brand": "WHISKAS Adult",
+          "price": "£11.85",
+          "price_value": 11.85,
+          "rating": 4.7,
+          "reviews": 3402,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71043sX-2fL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0BQNBM2N8",
+          "prev_rank": 5,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B08BL8QX55",
+          "rank": 6,
+          "title": "GOURMET Perle Wet Cat Food Ocean Collection Gravy Mix 40x85g Pouches",
+          "brand": "GOURMET Perle",
+          "price": "£15.50",
+          "price_value": 15.5,
+          "rating": 4.6,
+          "reviews": 2377,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/711HGl9JSIL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B08BL8QX55",
+          "prev_rank": 7,
+          "delta": 1,
+          "is_new": false
+        },
+        {
+          "asin": "B06Y3WGZTZ",
+          "rank": 7,
+          "title": "Pet Munchies Venison & Beef Liver Dog Training Treats, Grain Free Tasty Bites with Natural Real Meat, Low in Fat 50g",
+          "brand": "Pet Munchies",
+          "price": "£1.80",
+          "price_value": 1.8,
+          "rating": 4.7,
+          "reviews": 3446,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/710wA-gNETL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B06Y3WGZTZ",
+          "prev_rank": 6,
+          "delta": -1,
+          "is_new": false
+        },
+        {
+          "asin": "B00BSYR7K8",
+          "rank": 8,
+          "title": "Earth Rated Dog Poo Bags, Guaranteed Leak Proof and Extra Thick Waste Bag Refill Rolls For Dogs, Lavender Scented, 270 Count",
+          "brand": "Earth Rated",
+          "price": "£10.49",
+          "price_value": 10.49,
+          "rating": 4.7,
+          "reviews": 231093,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71BiFAl4zsL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B00BSYR7K8",
+          "prev_rank": 8,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B0BQ3Q43CD",
+          "rank": 9,
+          "title": "WHISKAS Adult Wet Cat Food in Jelly 40x85g Poultry Feasts | Adult cat food with 100% high quality ingredients, Cat food in jelly with 90% animal-source protein & immune support",
+          "brand": "WHISKAS Adult",
+          "price": "£11.85",
+          "price_value": 11.85,
+          "rating": 4.7,
+          "reviews": 6652,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71W-gA2xCEL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0BQ3Q43CD",
+          "prev_rank": 11,
+          "delta": 2,
+          "is_new": false
+        },
+        {
+          "asin": "B074F2M8V3",
+          "rank": 10,
+          "title": "SHEBA Fine Flakes Adult Wet Cat Food Pouches 40x85g Fish (Pack of 40) | Wet cat food pouches with whitefish, salmon, cod & tuna, Cat food in jelly with no artificial colours or preservatives",
+          "brand": "SHEBA Fine",
+          "price": "£17.68",
+          "price_value": 17.68,
+          "rating": 4.7,
+          "reviews": 6357,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/61tgN8Rkg-L._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B074F2M8V3",
+          "prev_rank": 10,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B0DYDVGJBP",
+          "rank": 11,
+          "title": "PURINA ONE Bifensis Adult Dry Cat Food Chicken 7.5kg Pack",
+          "brand": "PURINA ONE",
+          "price": "£23.99",
+          "price_value": 23.99,
+          "rating": 4.8,
+          "reviews": 13059,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71shbGwKR+L._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0DYDVGJBP",
+          "prev_rank": 9,
+          "delta": -2,
+          "is_new": false
+        },
+        {
+          "asin": "B09XDHHJ4G",
+          "rank": 12,
+          "title": "Wagg Active Goodness Complete Dry Adult Dog Food Beef 12kg | Meaty Ingredients Come 1st - 100% Balanced with Natural Ingredients - Supports Digestive Health",
+          "brand": "Wagg Active",
+          "price": "£8.99",
+          "price_value": 8.99,
+          "rating": 4.7,
+          "reviews": 2683,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/618k+gNOo4L._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B09XDHHJ4G",
+          "prev_rank": 12,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B0CY5LF8DW",
+          "rank": 13,
+          "title": "FELIX Original Mixed Selection in Jelly Wet Cat Food 40x85g",
+          "brand": "FELIX",
+          "price": "£9.99",
+          "price_value": 9.99,
+          "rating": 4.7,
+          "reviews": 3908,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/812KanVYFxL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0CY5LF8DW",
+          "prev_rank": 13,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B014PCXKNW",
+          "rank": 14,
+          "title": "Catsan Hygiene Non-Clumping Cat Litter",
+          "brand": "Catsan Hygiene",
+          "price": "£7.49",
+          "price_value": 7.49,
+          "rating": 4.7,
+          "reviews": 4319,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71ZEJF7qhdL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B014PCXKNW",
+          "prev_rank": 16,
+          "delta": 2,
+          "is_new": false
+        },
+        {
+          "asin": "B0047VWPNI",
+          "rank": 15,
+          "title": "ProDen PlaqueOff 60g Powder for Dogs - VOHC Accepted, 6-Month Supply | VOHC Accepted, Clinically Proven, Organic Seaweed for Dogs, Removes Bad Breath,Tartar Build-up, Formation, 100% Natural,",
+          "brand": "ProDen PlaqueOff",
+          "price": "£13.60",
+          "price_value": 13.6,
+          "rating": 4.2,
+          "reviews": 34355,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71O7xRjCdkL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0047VWPNI",
+          "prev_rank": 14,
+          "delta": -1,
+          "is_new": false
+        },
+        {
+          "asin": "B07JD6VHXG",
+          "rank": 16,
+          "title": "Lily's Kitchen Natural Adult Dog Food Wet, 150g",
+          "brand": "Lily's Kitchen",
+          "price": "£7.49",
+          "price_value": 7.49,
+          "rating": 4.6,
+          "reviews": 7063,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71aJnxICHHL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B07JD6VHXG",
+          "prev_rank": 15,
+          "delta": -1,
+          "is_new": false
+        },
+        {
+          "asin": "B08LPMK715",
+          "rank": 17,
+          "title": "FELIX Tasty Shreds Adult Wet Cat Food, 40 x 80g",
+          "brand": "FELIX Tasty",
+          "price": "£12.07",
+          "price_value": 12.07,
+          "rating": 4.6,
+          "reviews": 3614,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/714Tvips6+L._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B08LPMK715",
+          "prev_rank": 17,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B07GFYV86Z",
+          "rank": 18,
+          "title": "by Amazon - Complete Dry Cat Food with Chicken, Turkey and Vegetables, 1 pack of 3kg",
+          "brand": "by Amazon",
+          "price": "£5.45",
+          "price_value": 5.45,
+          "rating": 4.5,
+          "reviews": 8146,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71sbqZfXXqL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B07GFYV86Z",
+          "prev_rank": 18,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B08X5Q9B8J",
+          "rank": 19,
+          "title": "Harringtons Complete Wet Adult Dog Food Trays Meaty Pack 16x400g | 90% Meat & Veg - Made with Natural Ingredients - Freshly Prepared Meat Ingredients - Maintains Skin & Coat",
+          "brand": "Harringtons Complete",
+          "price": "£13.15",
+          "price_value": 13.15,
+          "rating": 4.6,
+          "reviews": 2837,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/81J+EGSMIQL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B08X5Q9B8J",
+          "prev_rank": 21,
+          "delta": 2,
+          "is_new": false
+        },
+        {
+          "asin": "B01CZNPFCC",
+          "rank": 20,
+          "title": "Simple Solution Extreme Pet Stain and Odour Remover Triple Strength 500ml",
+          "brand": "Simple Solution",
+          "price": "£7.99",
+          "price_value": 7.99,
+          "rating": 4.3,
+          "reviews": 48169,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71u-VxupjNL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B01CZNPFCC",
+          "prev_rank": 19,
+          "delta": -1,
+          "is_new": false
+        },
+        {
+          "asin": "B006V3OB64",
+          "rank": 21,
+          "title": "Earth Rated Dog Poo Bags with Handles, Easy Tie and Guaranteed Leakproof, Lavender Scented, 120 Bags",
+          "brand": "Earth Rated",
+          "price": "£5.99",
+          "price_value": 5.99,
+          "rating": 4.7,
+          "reviews": 31310,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71tisp8d-WL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B006V3OB64",
+          "prev_rank": 22,
+          "delta": 1,
+          "is_new": false
+        },
+        {
+          "asin": "B0BCK4K9ZC",
+          "rank": 22,
+          "title": "FRONTLINE WORMER - Worming Tablets for Dogs - 2 Tablets",
+          "brand": "FRONTLINE WORMER",
+          "price": "£5.69",
+          "price_value": 5.69,
+          "rating": 4.6,
+          "reviews": 9385,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71J9thqy62L._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0BCK4K9ZC",
+          "prev_rank": 20,
+          "delta": -2,
+          "is_new": false
+        },
+        {
+          "asin": "B0DG933ZKR",
+          "rank": 23,
+          "title": "by Amazon Clumping Fine Unscented Cat Litter 10L (Pack of 1)",
+          "brand": "",
+          "price": "£7.09",
+          "price_value": 7.09,
+          "rating": 4.2,
+          "reviews": 2258,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71TBwoB+K3L._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0DG933ZKR",
+          "prev_rank": 27,
+          "delta": 4,
+          "is_new": false
+        },
+        {
+          "asin": "B00V7XP662",
+          "rank": 24,
+          "title": "Ever Clean Clumping Cat Litter, Multicat, Scented, 10L | Scented for long-lasting freshness, Unbeatable Clumping Strength",
+          "brand": "Ever Clean",
+          "price": "£16.89",
+          "price_value": 16.89,
+          "rating": 4.4,
+          "reviews": 4442,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/61APvxs6oXL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B00V7XP662",
+          "prev_rank": 24,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B0F3DQLMM7",
+          "rank": 25,
+          "title": "Webbox Lick-e-Lix Cat Treats Variety Value Pack - Kitten Friendly, Grain Free, No Artificial Preservatives or Colours (50 Pack), Packaging May Vary",
+          "brand": "Webbox Lick-e-Lix",
+          "price": "£16.50",
+          "price_value": 16.5,
+          "rating": 4.8,
+          "reviews": 1975,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71K9La30xYL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0F3DQLMM7",
+          "prev_rank": 23,
+          "delta": -2,
+          "is_new": false
+        },
+        {
+          "asin": "B0DVGJXG16",
+          "rank": 26,
+          "title": "Scrumbles • Cat Treats • Krunchies • Dental • All Lifestages • 60g Bag • Active CHMP Ingredient • Hypoallergenic • No Added Sugar • Gluten Free • Low Calories",
+          "brand": "Scrumbles",
+          "price": "£1.00",
+          "price_value": 1.0,
+          "rating": 4.8,
+          "reviews": 718,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71CIbAdZNNL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B0DVGJXG16",
+          "prev_rank": 26,
+          "delta": 0,
+          "is_new": false
+        },
+        {
+          "asin": "B07NHGX19F",
+          "rank": 27,
+          "title": "Earth Rated Dog Wipes, Hypoallergenic, Cleaning and Hydrating, for Grooming Paws, Body and Bums, Lavender Scented, 100 Count",
+          "brand": "Earth Rated",
+          "price": "£5.36",
+          "price_value": 5.36,
+          "rating": 4.7,
+          "reviews": 24025,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/61dvtsC8ACL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B07NHGX19F",
+          "prev_rank": 25,
+          "delta": -2,
+          "is_new": false
+        },
+        {
+          "asin": "B08CJ6J3BP",
+          "rank": 28,
+          "title": "Dr. Beckmann Pet Stain & Odour Remover, 650ml | Eliminates stains and odours caused by pets. Targets urine. Ideal for carpets, rugs, doormats.",
+          "brand": "Dr Beckmann",
+          "price": "£3.50",
+          "price_value": 3.5,
+          "rating": 4.6,
+          "reviews": 16198,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71X3RLu4xDL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B08CJ6J3BP",
+          "prev_rank": 30,
+          "delta": 2,
+          "is_new": false
+        },
+        {
+          "asin": "B07QZYP7QH",
+          "rank": 29,
+          "title": "PURINA ONE Mini Fillets Mixed Selection in Gravy Adult Wet Cat Food 40x85g",
+          "brand": "PURINA ONE",
+          "price": "£14.75",
+          "price_value": 14.75,
+          "rating": 4.6,
+          "reviews": 6986,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71Rt-P1OiaL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B07QZYP7QH",
+          "prev_rank": 28,
+          "delta": -1,
+          "is_new": false
+        },
+        {
+          "asin": "B00KVGRZ6A",
+          "rank": 30,
+          "title": "IAMS Adult Complete Dry Cat Food Chicken 3kg - Supports Strong Immune System",
+          "brand": "IAMS Adult",
+          "price": "£14.48",
+          "price_value": 14.48,
+          "rating": 4.7,
+          "reviews": 9359,
+          "badges": [],
+          "image": "https://images-eu.ssl-images-amazon.com/images/I/71g9g3sg5nL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.co.uk/dp/B00KVGRZ6A",
+          "prev_rank": 29,
+          "delta": -1,
+          "is_new": false
+        }
+      ],
+      "brands": [
+        {
+          "brand": "Earth Rated",
+          "count": 3
+        },
+        {
+          "brand": "Catsan Hygiene",
+          "count": 2
+        },
+        {
+          "brand": "WHISKAS Adult",
+          "count": 2
+        },
+        {
+          "brand": "PURINA ONE",
+          "count": 2
+        },
+        {
+          "brand": "FELIX Doubly",
+          "count": 1
+        },
+        {
+          "brand": "WINALOT Sunday",
+          "count": 1
+        },
+        {
+          "brand": "GOURMET Perle",
+          "count": 1
+        },
+        {
+          "brand": "Pet Munchies",
+          "count": 1
+        },
+        {
+          "brand": "SHEBA Fine",
+          "count": 1
+        },
+        {
+          "brand": "Wagg Active",
+          "count": 1
+        },
+        {
+          "brand": "FELIX",
+          "count": 1
+        },
+        {
+          "brand": "ProDen PlaqueOff",
+          "count": 1
+        }
+      ],
+      "stats": {
+        "avg_rating": 4.61,
+        "total_reviews": 753211,
+        "median_price": 10.99,
+        "with_price": 30
+      },
+      "count": 30,
+      "scraped_at": "2026-12-05T14:55:39.249699+00:00",
+      "stale": true
+    },
     "sports": {
       "ok": false,
       "label": "Sports & outdoors",
       "group": "Everyday",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/sports",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fsports&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:12.582211+00:00",
+      "failed_at": "2026-12-30T13:24:02.538695+00:00",
       "products": [
         {
           "asin": "B08GCT8SXZ",
@@ -10493,7 +10493,7 @@
       "group": "Everyday",
       "url": "https://www.amazon.co.uk/Best-Sellers/zgbs/baby",
       "error": "403 Client Error: Forbidden for url: https://api.scraperapi.com/?api_key=7ae94ad0c6454c4e4134567efb8fd4cd&url=https%3A%2F%2Fwww.amazon.co.uk%2FBest-Sellers%2Fzgbs%2Fbaby&country_code=gb&render=true",
-      "failed_at": "2026-12-30T04:08:17.469779+00:00",
+      "failed_at": "2026-12-30T13:24:04.792693+00:00",
       "products": [
         {
           "asin": "B08MXSBRSB",
